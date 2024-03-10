@@ -13,3 +13,10 @@ We also must keep in mind that code is a very small and limited set of concerns 
 
 <img width="426" alt="Screenshot 2024-03-03 at 9 09 47 PM" src="https://github.com/VelezReyes/tech-fellows-col-2024/assets/1380407/972bb22f-0d83-4204-ab0e-00b626653d8d">
 
+## Perspective Iceberg
+Code is a very small part of the surface area that you need to understand, master, and inquire about in order to be an effective and aware technical leader. Every time you approach a new project, an existing codebase, try to answer these questions.
+<img width="426" alt="Screenshot 2024-03-03 at 9 09 47 PM" src="https://github.com/VelezReyes/tech-fellows-col-2024/assets/1380407/e54a0bf7-9236-4391-9dd7-ff01add78051">
+
+
+
+
