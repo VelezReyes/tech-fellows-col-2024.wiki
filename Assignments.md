@@ -16,6 +16,7 @@ We also suggest keeping the following in mind:
 * How much are you speaking vs how much is the other person speaking? Are you having a "balanced" conversation in this sense?
 * How can you inquire about their current moment in life (their current day, week, etc.) as well as their past and what has led them to this moment?
 * Perhaps you could ask for feedback from the other person about what it was like to be in conversation with you? Could you ask for a specific suggestion to improve?
+* Refer to this [article](https://www.nytimes.com/2015/01/11/style/modern-love-to-fall-in-love-with-anyone-do-this.html) with 36 questions to fall in love that we referred to in the session
 
 ### Intro to Prompt Engineering
 
