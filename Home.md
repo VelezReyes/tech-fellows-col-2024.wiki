@@ -85,8 +85,8 @@ These are your _assigned_ home groups, but they are subject to change in March. 
 
 | Group      | Who |
 | ---      | --- |
-| 0   | Maria Fernanda Palencia Caceres - David Castrillón Vallejo - Estefania Mazo Uribe - Maria Camila Recuero Severiche |
-| 1   | Juan Sebastian Diaz Sanchez - Miller Andres Ostos Castro - Jonattan Infante Vargas | 
+| 0   | Diego Felipe Garcia Gallo - David Castrillón Vallejo - Estefania Mazo Uribe - Maria Camila Recuero Severiche |
+| 1   | Maria Fernanda Palencia Caceres - Juan Sebastian Diaz Sanchez - Miller Andres Ostos Castro - Jonattan Infante Vargas | 
 | 2   | Juan Felipe Forero - Juan Cortes - Mateo Olaya Aricapa - Oscar David Rojas Pardo |
 | 3.  | Juan Andres Bueno Ramirez - Juan Jacobo Garcia - Daniel Ruiz - Miguel Castellanos |
 | 4   | Sergio Franco - Julian Orozco - José Fernando Restrepo Sánchez - Mateo Palomá |
