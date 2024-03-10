@@ -1,3 +1,31 @@
+# Week 4 & 5 - Assignments
+
+## [HOME GROUP] Legacy and Infrastructure
+
+As a home group, you will have until March 23rd, 9:00pm COL to complete several milestones involving inheriting code and improving it! Please read the [assignment](https://docs.google.com/document/d/1jh3KzlB5vqfghZRPSWKxlInZOGlzWUgNJL61_IXM7B8/edit?usp=sharing) in detail feel free to ask questions in #technical for followups.
+
+## Individual Exercises
+
+You have two required "individual" exercises, and then several suggested tutorials.
+
+### Curious Inquiry
+
+**By Mar 20th** Remember how we had breakouts in Week 4 and asked deep questions to learn more about each other? The good news is... you have the chance to continue those conversations! Please find a time with the person you were in a breakout room with and have at least a 30 minute conversation practicing asking questions, inquiring, and stretching your curiosity and care 😄 Submit a SCREENSHOT in #non-tech-learning and something beautiful you discovered about each other!
+
+We also suggest keeping the following in mind: 
+* How much are you speaking vs how much is the other person speaking? Are you having a "balanced" conversation in this sense?
+* How can you inquire about their current moment in life (their current day, week, etc.) as well as their past and what has led them to this moment?
+* Perhaps you could ask for feedback from the other person about what it was like to be in conversation with you? Could you ask for a specific suggestion to improve?
+
+### Intro to Prompt Engineering
+
+Please walk through [this guide](https://platform.openai.com/docs/guides/prompt-engineering) provided by OpenAI. Specifically, the sections "Prompt Engineering", "Production best practices", and "Safety best practices" are required.
+
+Create an assistant in the [playground](https://platform.openai.com/assistants) and share the link to your assistant in #technical when you're done as proof of this task! Please use the hashtag #assistant when you make your Slack post.
+
+### Tutorials
+We will release some suggested tutorials in a couple of days 💯 
+
 # Week 3 - Assignments
 
 ## APIs
@@ -161,6 +189,14 @@ You will be taking a unified coding test (~ 1 hour) the 2nd week of March as a f
 * SQL
 * API interfaces
 * ORM concepts
+
+# LLM Usage Guidelines
+
+For now, we have invited you all to an organizational account in OpenAI. _Keep in mind that your playground usage incurs cost!_ The invites we have extended are for ver+ tf usage exclusively.
+
+We want to incorporate LLM usage into your learning journey, both the user facing interface and eventually the API. For now, we encourage you to use the Playground to make assistants and issue queries. However, we caution you that new models and heavy retrieval usage can add up and be expensive. We expect each person to not cross a $10USD threshold each month, so please get an idea for how expensive different queries and models are by reading about the pricing structure and seeing how much common queries cost through the token usage count.
+
+We will be extending invites to Claude in the near future!
 
 # Cloud Computing Guidelines
 
