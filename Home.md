@@ -61,9 +61,9 @@ Below, we will update the syllabus on a rolling basis. The following will be pro
 
 | Module      | Date | Seminar Materials | Assignments | Toolkit |
 | ----------- | ----------- | ----------- | ----------- |----------- |
-| 1      | Feb 10 2024   | [Slides](https://docs.google.com/presentation/d/1nIV-0rxQ8p7hP5ZyHbH1G4nWfefwa_mKwlfvvIB0BnU/edit?usp=sharing) | [Link](https://github.com/VelezReyes/tech-fellows-col-2024/wiki/Assignments#week-1---assignments) | Coming Soon! |
-| 2      | Feb 17 2024   | [Slides](https://docs.google.com/presentation/d/1clWoxfUFArTLeYHmVICpwgX7XJ9IpDhqbcN049YsCkQ/edit?usp=sharing) | [Link](https://github.com/VelezReyes/tech-fellows-col-2024/wiki/Assignments#week-2---assignments) | [[ TBD ]] |
-| 3     | Feb 24 2024   | [Slides](https://docs.google.com/presentation/d/1YBilg0ZkDuKeLULRT12gROojC4p8jCnJw7Gw53Zl5Sg/edit?usp=sharing) | [Link](https://github.com/VelezReyes/tech-fellows-col-2024/wiki/Assignments#week-3---assignments) | [[ TBD ]] |
+| 1      | Feb 10 2024   | [Slides](https://docs.google.com/presentation/d/1nIV-0rxQ8p7hP5ZyHbH1G4nWfefwa_mKwlfvvIB0BnU/edit?usp=sharing) | [Link](https://github.com/VelezReyes/tech-fellows-col-2024/wiki/Assignments#week-1---assignments) | [Toolkit](https://github.com/VelezReyes/tech-fellows-col-2024/wiki/First-Week-Toolkit) |
+| 2      | Feb 17 2024   | [Slides](https://docs.google.com/presentation/d/1clWoxfUFArTLeYHmVICpwgX7XJ9IpDhqbcN049YsCkQ/edit?usp=sharing) | [Link](https://github.com/VelezReyes/tech-fellows-col-2024/wiki/Assignments#week-2---assignments) | [Toolkit](https://github.com/VelezReyes/tech-fellows-col-2024/wiki/Second-Week-Toolkit) |
+| 3     | Feb 24 2024   | [Slides](https://docs.google.com/presentation/d/1YBilg0ZkDuKeLULRT12gROojC4p8jCnJw7Gw53Zl5Sg/edit?usp=sharing) | [Link](https://github.com/VelezReyes/tech-fellows-col-2024/wiki/Assignments#week-3---assignments) | [Toolkit](https://github.com/VelezReyes/tech-fellows-col-2024/wiki/Third-Week-Toolkit) |
 | 4     | Mar 9 2024   | Coming Soon! | [Link](https://github.com/VelezReyes/tech-fellows-col-2024/wiki/Assignments#week-4--5---assignments) | [[ TBD ]] |
 | 5 :star:      | Mar 16 2024   | Coming Soon! | Coming Soon! | [[ TBD ]] |
 | 6      | Apr 6 2024   | Coming Soon! | Coming Soon! | [[ TBD ]] |
@@ -120,4 +120,6 @@ These are your _assigned_ home groups, but they are subject to change in March. 
 * [Diego Vélez](https://www.linkedin.com/in/diegovelezg/), guest facilitator
 
 Questions? Curious about the program? Please contact karen@velezreyesmas.com for technical matters.
+
+
 
