@@ -8,45 +8,35 @@ LinkedIn experienced remarkable exponential growth, and Jeff Weiner has highligh
 
 During Jeff Weiner's tenure as CEO, one impressive aspect was an anonymous survey of all LinkedIn employees, regardless of position. The question was simple, "How many of you are completely satisfied with your job here?" The result, 100% ✔️ satisfaction, demonstrates the power of leadership with an ethical perspective. Not only are we creating innovative technology, but we are also improving people's quality of life. This underscores the importance of maintaining a compassionate approach in our leadership.
 
-## What is Happiness?
+## Unveiling True Happiness: Beyond Material Gains
 
-Let's explore two concepts of **Happiness**: 😃 **Hedonic**  and **Eudaimonic** 👐🏽. Hedonic happiness refers to the pleasure and positive emotional states that arise from rewarding experiences and the absence of pain. This type of happiness is highly dependent on external outcomes; we feel good when we experience pleasure, but bad when we face discomfort or pain. Satisfying our basic needs, such as eating, sleeping, and access to education and health, fall into this category.
+This passage explores the concept of happiness, highlighting the distinction between:
 
-On the other hand, eudaimonia, or genuine happiness, is a type of well-being and fulfillment that does not depend on external stimuli. It is the result of living a meaningful and purposeful life, where we find happiness in contributing to the world rather than just receiving from it. Have you ever felt that sense of fulfillment from doing something you love, not noticing the time passing, and ending up with more energy than you started with? That's eudaimonia in action: a lasting happiness that comes from offering something to the world that doesn't fade with time or additional experiences.
+- **Hedonic Happiness**: Focusing on fleeting pleasure and external achievements like material possessions.
+- **Eudaimonic Happiness**: Finding fulfillment and purpose through contributing to the greater good and fostering meaningful relationships.
 
-It is important to distinguish between these two perceptions of happiness. Often, we focus too much on hedonic happiness, seeking material pleasures and external goals such as a good salary, a house, or a new car. However, while we pursue these goals, we should not lose sight of the genuine happiness that *comes from contributing to the world and having meaningful relationships*. The quality of our relationships, as the longest-running Harvard happiness study reveals, is what determines our satisfaction with life, beyond material achievements.
+It is believed that true happiness stems from eudaimonia.
 
-Interestingly, despite the steady increase in gross domestic product (GDP) over the years, people's level of life satisfaction has not changed significantly. This suggests that **emotional well-being** is not necessarily linked to economic growth. Also, it is possible that the sociopolitical changes of recent decades have had an impact on our perception of happiness, and it is something we should consider as we reflect on our pursuit of true happiness in life 💯.
+## Key Takeaways:
 
-> "It’s important to have balanced mental health because otherwise, it can be very challenging to manage your emotions in different situations, especially if you are working in a fast-changing environment. It (can be) very stressful and hard to manage all the things arriving to you in a very short time. It’s also very important to have ethics to understand why the members of your team work since everyone has their own (personal) lives. As a leader, you have to understand that every person has their interests and different problems, and you need to have compassion with them. That’s how you can understand what are their problems and maintain the team’s motivation"
->
->Student’s Comment.
+- Material wealth does not guarantee lasting satisfaction.
+- Strong connections with others are crucial for emotional well-being.
+- A supportive work environment that prioritizes ethics and mental safety fosters individual and collective happiness.
 
-When we talk about leadership, we mean precisely this: recognizing the individuality and humanity in each person. Have you heard about this or are you familiar with it?
 
-Google, at one time, became obsessed with discovering what makes one team more productive than another. They researched to understand this phenomenon, and you know what they discovered? The most important thing for a team to perform is not its technical or academic level, but emotional security. The most productive teams, even within companies like [Google], are those that feel emotionally safe to work, where there is room to make mistakes, to show their humanity, and to try again. This is why Google's obsession with this issue is so significant. As leaders, if you want your teams to perform, you must be able to create a psychologically safe environment 🧠.
 
-## Let’s explore in detail what genuine happiness means.
+<img width="489" alt="iceberg software" src="https://github.com/VelezReyes/tech-fellows-col-2024/assets/111543414/699d0ce3-ae14-4d45-b82b-4ef7739bf5fa">
 
-[Genuine happiness], according to the [Mind and Life Institute], is composed of three main elements: ethics, wisdom, and mental balance. These components are crucial to experiencing lasting happiness in our daily lives. Now, I will briefly explain each of these concepts, although they are complex topics that may require years of study to fully understand.
 
-Starting with **Ethics**, we can understand it as the behavior that arises from repeated acts in pursuit of the common good. It is important to emphasize that it is not simply a matter of doing good occasionally, but of adopting consistent conduct for the benefit of all. The origin of the word "ethics" offers us a valuable lesson about living with diversity and differences among people.
+## Food for Thought:
 
-**Wisdom**, on the other hand, involves having a deep understanding of the nature of things and acting accordingly. It is discerning what knowledge and skills lead to true happiness, both for ourselves and for others. In short, it is about seeing things as they are and making decisions from that perspective.
+- How can we cultivate ethics, wisdom, and mental balance in our daily lives?
+- Why are these aspects essential in technological fields?
 
-Finally, **Mental Balance** is fundamental to maintaining a serene and focused mind amid life's adversities and challenges. It is the ability to remain calm and clear-headed, even in difficult situations, that enables us to face life's ups and downs with grace and composure.
+## In essence:
+This piece challenges the idea of equating happiness solely with material success. 
+It emphasizes the significance of purpose, contribution, and strong relationships in achieving true and lasting fulfillment.
 
-These three elements, ethics, wisdom, and mental balance, are fundamental pillars for experiencing genuine and lasting happiness in our lives. Let's continue with the presentation to delve deeper into these concepts and explore how we can cultivate them in our own lives.
-
-### Some final reflections 
-
-You know how to maintain a balance of attention, stay focused and present in our cognition and emotions, and have an emotional balance. What do we do when we are angry? How do we deal with situations that make us angry, like a boss who leaves us furious? This is something that is very much present in the business world, isn't it? Throughout the Fellowship, there’ll be an exploration of the four spheres of mental experience. Having mental balance does not mean never being angry or always being present and having the highest cognition, because we are human. However, it does mean having the right tools🧰 and resources to handle anger and challenges when they arise.
-
-Now, we invite you to reflect a little bit, taking into account the three domains of genuine happiness: ethics, wisdom, and mental balance. Why are they so important in the technological field? In what situations or technological contexts in your university life 🧑‍🎓, work life 🧑‍💼, or in programs like this one have you experienced the lack or presence of these domains?
-
-Now let's understand some more elements related to software development.
-
----
 
 ## Historical Review of Information Sciences
 
@@ -58,17 +48,19 @@ Therefore, before delving into code implementation, it's essential to consider b
 
 ### Technology
 
-Yes, precisely what is sought to be built and developed to improve some aspect of something. This concept, which we handle on a daily basis, could be defined as follows: A cyclical process that **constantly feeds back on itself** to adapt and improve. Its main source of feedback is **scientific research and development** 🧑‍🔬. This generates methods, techniques, and knowledge that allow for the improvement of processes, materials, and the understanding of its object of study. This knowledge is then utilized to create procedures, techniques, and instruments that apply scientific knowledge.
+**The Essence of Technological Progress**
 
-Knowledge manifests itself as a **practical and easily reproducible product** that enhances or simplifies a problem that was previously cumbersome or complex, or even enables activities that were not possible before (opening up a new space for constant feedback). Or it satisfies a need demanded by society.
+Technology is not just a buzzword; it's a cyclical process that evolves through continuous feedback, primarily from scientific research and development. This cycle generates methods, techniques, and knowledge that enhance processes and materials, leading to the creation of practical, reproducible products that simplify complex problems or enable previously impossible activities.
 
-You're probably imagining technological development in everything related to electronic devices and information technologies right now. But the truth is that technology encompasses more than just this topic, as it also develops in:
+While many associate technology solely with electronic devices and information technologies, its scope is far broader, encompassing social environments, new material generation, and psychological strategies for growth and well-being. Yet, amidst this expanse, our focus remains steadfast on programming and computer science, the cornerstones of modern technological advancement.
 
-- Social environments (such as public institutions or elections).
-- The generation of new materials.
-- Psychological aspects (developing strategies that promote greater growth or well-being).
+To delve deeper into the transformative power of technology, we invite you to watch the accompanying video. It complements the insights shared here and offers a visual journey through the milestones of technological evolution. Don't miss out on this opportunity to witness the unfolding story of innovation that shapes our world.
 
-And in many others. But of course, here we have a goal, and although we want to have a broad framework, we also don't want to lose sight of our focus: programming and computer science🧑‍💻.
+<div align="left">
+      <a href="https://www.youtube.com/watch?v=RH_cRVzobgE">
+         <img src="https://img.youtube.com/vi/RH_cRVzobgE/0.jpg" style="width:100%;">
+      </a>
+</div>
 
 #### Historical Evolution of Information Technologies
 
