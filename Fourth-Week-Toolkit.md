@@ -83,7 +83,7 @@ It's challenging to bring oneself into the conversation, perhaps revealing somet
 > Different studies have found that 85% of people, regardless of their level or experience, feel nervous when talking to others. We believe the other 15% are lying 😆. If you want to tackle this better, practice with these apps: [Headspace] and [insight timer]
 ---
 
-We want to wrap this up by recommending these two resources: first, [how to Get Good at Small Talk, and Even Enjoy It], and second, [overcoming Bad Inner Voices]. Lastly, since we're touching on the topic of feedback, here are insights from some of the top technology leaders and CEOs on what they want from new leaders in technology.
+We want to wrap this up by recommending these two resources: first, [how to Get Good at Small Talk, and Even Enjoy It], and second, [overcoming Bad Inner Voices]. Lastly, since we're touching on the topic of feedback, here are insights from some of the top technology leaders and CEOs on [what they want from new leaders in technology].
 
 <img width="656" alt="jamboard_with_feedback" src="https://github.com/VelezReyes/tech-fellows-col-2024/assets/92340758/297af4f8-3660-4c5c-a21c-b0332760058b">
 
@@ -100,6 +100,7 @@ We want to wrap this up by recommending these two resources: first, [how to Get 
 [these questions]: https://www.nytimes.com/es/2015/02/10/espanol/cultura/las-36-preguntas-que-llevan-al-amor.html
 [how to Get Good at Small Talk, and Even Enjoy It]: https://www.youtube.com/watch?v=IRG-YubP1rw
 [overcoming Bad Inner Voices]: https://www.youtube.com/watch?v=gGuZVuUBeiQ
+[what they want from new leaders in technology]: https://www.youtube.com/watch?v=f4K9yI8antg
 
 
 
