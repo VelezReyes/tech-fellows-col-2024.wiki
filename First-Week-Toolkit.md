@@ -3,6 +3,8 @@
 
 **Ver+Tech-Fellowship**
 
+![](https://files.slack.com/files-pri/T06FFQBGQGP-F06S89PMZ7D/5.png)
+
 Created by [VélezReyes+]💜 philanthropic platform, [Ver+ Tech Fellowship] is a talent acceleration focused on creating and supporting the next generation of Colombian 🇨🇴 technological leaders. In Colombia, you can easily predict a child’s future from the very minute they are born 👶🏽. The solution is for every child to access the opportunities to build their own future, a guiding pillar for VélezReyes+. Committed to creating a world with equal access to opportunities ⚖️, VélezReyes+ made public to all Ver+ Tech Fellowship applicants the Fellowship’s curriculum to make it possible for more people to reach their potential in technology and beyond.
 
 ## What You Should Expect 🤔
