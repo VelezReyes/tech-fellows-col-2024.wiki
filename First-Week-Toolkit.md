@@ -1,32 +1,21 @@
 
 # What is the Fellowship and how to move forward with this self-taught project?
 
-**Ver+Tech-Fellowship**
-
 ![mission](https://pbs.twimg.com/media/GKGXaR8X0AAhZ_T?format=jpg&name=large)
 
 ## What You Should Expect 🤔
 
-We will weekly update this project until the last week of the program. This program is essentially structured towards people who have at least some experience with coding 👨🏽‍💻👩🏽‍💻, and throughout the first weeks it will include a lot of Spanish before smoothly transitioning to English-immersed lessons. You are encouraged to use an IDE like Visual Studio Code to complete exercises and future projects; be patient, curious, and enterprising to study the curriculum and find solutions; and cultivate self-discipline and commitment to complete this project.
-
-While this guide is designed to be self-paced and self-taught, we highly recommend you to set learning goals 📃. Take your time and join us as the next Colombian tech leader.
+![expect](https://pbs.twimg.com/media/GKGXo2UXwAIxW-T?format=jpg&name=large)
 
 ## Our First Session Reflections 🤔
 
-- What is one thing that you are passionate about and why?/ ¿Qué es algo que te apasiona y por qué?
+![reflection](https://pbs.twimg.com/media/GKGYYqPWgAALObz?format=jpg&name=large)
 
-
-- What was it like to meet other students in breakout rooms? How did you feel about it? / ¿Cómo fue conocer a otros estudiantes en las salas de descanso? ¿Cómo te sentiste al respecto?
-
-
--  Is there anything that anyone shared that touched you in some way? / ¿Hay algo que alguien haya compartido que te haya tocado de alguna manera?
-
-
-What is one rule or agreement 📝 that you’d want to guide yourself with while exploring this project in order to achieve your hopes and expectations? This can be technology-related or not. For example, "I want to challenge myself to reach out more to others because I’m very shy 🙈" . Or organize my time better. Or sleep before midnight. It can be any type of agreement: what time of agreement would you like to settle with yourself to achieve what you want?
+What is one rule or agreement 📝 that you’d want to guide yourself with while exploring this project in order to achieve your hopes and expectations? This can be technology-related or not. For example, "I want to challenge myself to reach out more to others because I’m very shy 🙈" . Or organize my time better. Or sleep before midnight. It can be any type of agreement: what would you like to promise yourself to achieve what you want?
 
 ## Curriulum
 
-Based on learning theories like socratic methods, project-based learning, and development of self-awareness and mindset, we established a curriculum that explores technologies like SQL, Python🐍, architecture, back-end, front-end, and more. Each module should take an average of **5 hours** to complete.
+![curriculum](https://pbs.twimg.com/media/GKGX0xAWQAAPLLY?format=jpg&name=large)
 
 ### Resources to Improve Your English
 
