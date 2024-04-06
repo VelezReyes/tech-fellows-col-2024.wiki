@@ -65,7 +65,7 @@ Below, we will update the syllabus on a rolling basis. The following will be pro
 | 2      | Feb 17 2024   | [Slides](https://docs.google.com/presentation/d/1clWoxfUFArTLeYHmVICpwgX7XJ9IpDhqbcN049YsCkQ/edit?usp=sharing) | [Link](https://github.com/VelezReyes/tech-fellows-col-2024/wiki/Assignments#week-2---assignments) | [Toolkit](https://github.com/VelezReyes/tech-fellows-col-2024/wiki/Second-Week-Toolkit) |
 | 3     | Feb 24 2024   | [Slides](https://docs.google.com/presentation/d/1YBilg0ZkDuKeLULRT12gROojC4p8jCnJw7Gw53Zl5Sg/edit?usp=sharing) | [Link](https://github.com/VelezReyes/tech-fellows-col-2024/wiki/Assignments#week-3---assignments) | [Toolkit](https://github.com/VelezReyes/tech-fellows-col-2024/wiki/Third-Week-Toolkit) |
 | 4     | Mar 9 2024   | [Slides](https://docs.google.com/presentation/d/1xsJ-JlMyf-6rh4e_wg22VPkbdkBUXKpka4fBBcMoLr4/edit?usp=sharing) | [Link](https://github.com/VelezReyes/tech-fellows-col-2024/wiki/Assignments#week-4--5---assignments) | [Toolkit](https://github.com/VelezReyes/tech-fellows-col-2024/wiki/Fourth-Week-Toolkit) |
-| 5 :star:      | Mar 16 2024   | [Slides](https://docs.google.com/presentation/d/1ArSj1iJX2yfoBpbmFSWzrepjTCmOdUAztRPga8X1hYI/edit?usp=sharing) | Coming Soon! | [[ TBD ]] |
+| 5 :star:      | Mar 16 2024   | [Slides](https://docs.google.com/presentation/d/1ArSj1iJX2yfoBpbmFSWzrepjTCmOdUAztRPga8X1hYI/edit?usp=sharing) | Coming Soon! | [Toolkit](https://github.com/VelezReyes/tech-fellows-col-2024/wiki/Fifth-Toolkit-Week) |
 | 6      | Apr 6 2024   | Coming Soon! | Coming Soon! | [[ TBD ]] |
 | 7      | Apr 13-14 2024   | Coming Soon! | Coming Soon! | [[ TBD ]] |
 | 8      | Apr 20 2024   | Coming Soon! | Coming Soon! | [[ TBD ]] |
