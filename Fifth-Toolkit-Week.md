@@ -21,9 +21,21 @@ Before we begin, we want to introduce you to a very important person in the Tech
 
 He is a person with a lot of experience and much to contribute. Our Tech Fellows did not miss this opportunity, so we want to share some of their questions and the answers given by Oscar.
 
-[Insert here videos of Julian and Mateo] 👀
 
-The world of entrepreneurship has many challenges, and one of the biggest is the emotional one.
+In these discussions with Mateo, Andrés, and Oscar, we delve into the essence of tech entrepreneurship, tackling internal challenges and external strategies. We cover overcoming knowledge gaps, the significance of co-founder selection, and the intricacies of funding. The dialogue emphasizes the value of patience, continuous learning, and adaptability, highlighting how individuals, whether leaders or contributors, extroverts or introverts, can thrive in the business world. It’s a comprehensive look at the skills and market understanding necessary for success in the tech industry.
+
+
+<div>
+   <a href="https://youtu.be/adV-t0oLc28?si=SBqonDkx6Y0BYYHi">
+         <img src="https://github.com/VelezReyes/tech-fellows-col-2024/assets/111543414/30fc754f-1c57-48e0-9d33-4b0a37807dda" style=width:200%>
+      </a>
+ <a href="https://youtu.be/7oj1EWz1jlo">
+         <img src="https://github.com/VelezReyes/tech-fellows-col-2024/assets/111543414/19384854-9f57-4524-9a2b-9bcbcddf4d34" style=width:200%>
+      </a>
+</div> 
+
+
+### The world of entrepreneurship has many challenges, and one of the biggest is the emotional one.
 
 |<img width="1000" alt="jorney emotional" src="https://github.com/VelezReyes/Ver-TechFellowship/assets/92340758/9727d168-3160-40c2-9025-935e83c882dc">|<img width="1000" alt="diego question" src="https://github.com/VelezReyes/Ver-TechFellowship/assets/92340758/1a9a36ca-b08e-473a-b942-8a053d79e8f2">|
 |--|--|
