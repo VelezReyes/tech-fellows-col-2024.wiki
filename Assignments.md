@@ -1,3 +1,9 @@
+# Week 6 - Assignments
+
+## [HOME GROUP] Putting It All Together
+
+As a NEW home group, you will have until May 7th, 9:00pm COL to design and complete a new project as outlined in this [assignment](https://docs.google.com/document/d/1X6jsl-9FAK1sRmDLea582UOv4WljHJ5E9XgB4wN09q4/edit). Make sure to join #maybehype!
+
 # Week 4 & 5 - Assignments
 
 ## [HOME GROUP] Legacy and Infrastructure
