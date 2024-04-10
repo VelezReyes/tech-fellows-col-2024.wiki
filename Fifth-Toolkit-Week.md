@@ -83,7 +83,7 @@ Now we have a small idea of what matters as a Software Engineer, now let's see w
 
 Start with this magistracy presentation of Oscar.
 
-[![Interview video](https://github.com/VelezReyes/Ver-TechFellowship/assets/92340758/53d975c5-07a0-4460-9119-d226731b4b89)](https://vimeo.com/928870027?share=copy)
+[![Interview video](https://github.com/VelezReyes/Ver-TechFellowship/assets/92340758/53d975c5-07a0-4460-9119-d226731b4b89)](https://youtu.be/9sASfQ1uf2g)
 
 You don't have to have an entrepreneurial attitude, even if you work for someone else, in a large company, or a startup, it will still be very relevant. Now 😉, if we think like an entrepreneur, we could understand this much better. The first thing is to have something clear, **Every success story is a long story of failures** and sometimes it may seem that the path to success is flat and simple. This may be due to the way success stories are told to us and perhaps to the [Curse Knowledge Bias] of those who tell them. Also, don't forget that if you are going to start in the world of entrepreneurship, this entails advantages and disadvantages, and you must carefully analyze your alignment with this.
 
