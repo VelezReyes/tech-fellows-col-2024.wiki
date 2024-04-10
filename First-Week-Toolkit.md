@@ -1,21 +1,21 @@
 
 # What is the Fellowship and how to move forward with this self-taught project?
 
-![mission](https://pbs.twimg.com/media/GKGXaR8X0AAhZ_T?format=jpg&name=large)
+![mission](https://github.com/VelezReyes/tech-fellows-col-2024/assets/92340758/7dbc1e55-995a-4f68-955c-8ad57a0e63fe)
 
 ## What You Should Expect 🤔
 
-![expect](https://pbs.twimg.com/media/GKGXo2UXwAIxW-T?format=jpg&name=large)
+![expect](https://github.com/VelezReyes/tech-fellows-col-2024/assets/92340758/e4ed5073-d1d0-4119-baf7-204fa09d05b9)
 
 ## Our First Session Reflections 🤔
 
-![reflection](https://pbs.twimg.com/media/GKGYYqPWgAALObz?format=jpg&name=large)
+![reflection](https://github.com/VelezReyes/tech-fellows-col-2024/assets/92340758/b9658b92-85c3-40d8-a40d-fa131a2c5a1c)
 
 What is one rule or agreement 📝 that you’d want to guide yourself with while exploring this project in order to achieve your hopes and expectations? This can be technology-related or not. For example, "I want to challenge myself to reach out more to others because I’m very shy 🙈" . Or organize my time better. Or sleep before midnight. It can be any type of agreement: what would you like to promise yourself to achieve what you want?
 
 ## Curriulum
 
-![curriculum](https://pbs.twimg.com/media/GKGX0xAWQAAPLLY?format=jpg&name=large)
+![curriculum](https://github.com/VelezReyes/tech-fellows-col-2024/assets/92340758/1e442fda-fdd5-47a8-8a1e-f10c7121fb28)
 
 ### Resources to Improve Your English
 
