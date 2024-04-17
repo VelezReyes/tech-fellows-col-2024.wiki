@@ -7,7 +7,7 @@ Every question we ask opens a door to a new dimension of knowledge and perspecti
 Join us on this journey to elevate your questioning skills, fostering a deeper understanding and connection with the world around you.
 
 <p align="center">
-<img width="800" alt="meeting with city of background" src="https://github.com/VelezReyes/tech-fellows-col-2024/assets/92340758/2853edf2-a2ed-4115-9997-fd57df54f011"/>
+<img width="500" alt="meeting with city of background" src="https://github.com/VelezReyes/tech-fellows-col-2024/assets/92340758/2853edf2-a2ed-4115-9997-fd57df54f011"/>
 <p/>
 
 1. **Start with genuine curiosity** 🤔: When asking a question, start from a place of genuine curiosity. Ask something you want to know, not just to fulfill a formality 🧑‍🎓. For example, if you're at a technology event, instead of simply asking how to get better at programming, you might ask, *"How can I get better at programming to contribute to projects that have a social impact? This is important to me because I want to use my skills to make a difference."*
@@ -50,11 +50,19 @@ You can check their LinkedIn profile on his photo.
 
 The Fellows had a significant meeting with various leaders of the tech industries, and that is what surprised them the most.
 
-![diego-take-away](https://github.com/VelezReyes/tech-fellows-col-2024/assets/92340758/d5ad57ee-2fae-41fb-aed1-a27c8db102f3)
+<p align="center">
+<img width="500" alt="meeting with city of background" src="https://github.com/VelezReyes/tech-fellows-col-2024/assets/92340758/d5ad57ee-2fae-41fb-aed1-a27c8db102f3"/>
+<p/>
 
-![jadver-take-away](https://github.com/VelezReyes/tech-fellows-col-2024/assets/92340758/d69b68c2-f297-4769-8e54-e73c53b7fa6d)
 
-![mateo_take_away](https://github.com/VelezReyes/tech-fellows-col-2024/assets/92340758/1a811421-2a00-4577-b73a-d63f72439587)
+<p align="center">
+<img width="500" alt="meeting with city of background" src="https://github.com/VelezReyes/tech-fellows-col-2024/assets/92340758/d69b68c2-f297-4769-8e54-e73c53b7fa6d"/>
+<p/>
+
+
+<p align="center">
+<img width="500" alt="meeting with city of background" src="https://github.com/VelezReyes/tech-fellows-col-2024/assets/92340758/1a811421-2a00-4577-b73a-d63f72439587"/>
+<p/>
 
 ## Reach Out Exercise
 
@@ -63,7 +71,7 @@ Go to the LinkedIn Search Bar: Start by typing the company name in the search ba
 **Select “People”**: After searching, a menu will appear under the search bar. Click on “People” to filter the results to show individuals instead of job listings or company pages.
 
 <p align="center">
-<img width="600" alt="Linkedin company" src="https://github.com/VelezReyes/tech-fellows-col-2024/assets/92340758/61960cb9-7515-4f59-8342-00f9367e4e77">
+<img width="600" alt="Linkedin company" src="https://github.com/VelezReyes/tech-fellows-col-2024/assets/92340758/533775e4-9720-41ae-baf3-9ad1568fd148">
 <p/>
 
 **Add Filters**: Use filters to narrow your search. You can type a location to find people in a specific city.
@@ -102,10 +110,10 @@ Or you can filter by education (like the university they attended), which can be
 
 ## Additional Tips
 
-- Research the Company and Industry: Showing knowledge about the company's latest news or industry trends will make your interactions more meaningful.
+- **Research the Company and Industry**: Showing knowledge about the company's latest news or industry trends will make your interactions more meaningful.
 
-- Be Professional: Always maintain a professional tone in your communications 💯.
+- **Be Professional**: Always maintain a professional tone in your communications 💯.
 
-Respect Their Time: Be understanding if they are not able to respond quickly or meet with you ⏩.
+- **Respect Their Time**: Be understanding if they are not able to respond quickly or meet with you ⏩.
 
 [alumni connections]: https://www.ef.com/wwen/blog/efacademyblog/what-is-an-alumni-network/
