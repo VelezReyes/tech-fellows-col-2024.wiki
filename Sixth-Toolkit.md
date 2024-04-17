@@ -25,6 +25,8 @@ Join us on this journey to elevate your questioning skills, fostering a deeper u
 
 # Guests
 
+You can check their LinkedIn profile on his photo.
+
 <table>
   <tr>
     <td><a href="https://www.linkedin.com/in/matiashoyl?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAAAs1-FsBGJI9ZXNduvt6SOwIVPNb0Z340WE&lipi=urn%3Ali%3Apage%3Ad_flagship3_search_srp_all%3BIxyFRj7sRG6mH%2Fo6M8KxXQ%3D%3D"><img src="https://github.com/VelezReyes/tech-fellows-col-2024/assets/92340758/8e7bc836-ef28-4311-9c30-14a61192f580" alt="matias-hoy"/></a></td>
@@ -39,8 +41,8 @@ Join us on this journey to elevate your questioning skills, fostering a deeper u
     <td><a href="https://www.linkedin.com/in/leonardo-ribeiro-de-castro-carvalho-736b0a46?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAAAnGa5oBaagLTNZljKKK7wJSVcJbqqRcsNE&lipi=urn%3Ali%3Apage%3Ad_flagship3_search_srp_all%3B2UNL2BcIRwaHm0jRktJ2Xw%3D%3D"><img src="https://github.com/VelezReyes/tech-fellows-col-2024/assets/92340758/b03c100c-6d39-449e-9677-93408574cbfb" alt="leonardo-calvarho"/></a></td>
   </tr>
   <tr>
-    <td colspan="2" align="center"><a href="https://www.linkedin.com/in/ludmilapontremolez?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAAAS36jIBreHBT8O4uwoN2-SoSsBt-NFbcLk&lipi=urn%3Ali%3Apage%3Ad_flagship3_search_srp_all%3BFggpRG4PRJaJJ7O0oCGykw%3D%3D"><img src="https://github.com/VelezReyes/tech-fellows-col-2024/assets/92340758/e3ec7e6a-5c8a-443e-9fb4-a2e2e4cb1a49" alt="ludmila-p" width="300"/></a></td>
-    <td colspan="2" align="center"><a href="https://www.linkedin.com/in/isadorakimura?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAAAYlXcYBWcecULePhcN-RlXQJwouxPl_Qus&lipi=urn%3Ali%3Apage%3Ad_flagship3_search_srp_all%3BkjCW6RlEQvGhlIODqzQwJA%3D%3D"><img src="https://github.com/VelezReyes/tech-fellows-col-2024/assets/92340758/b0119faa-2fb5-4c09-96f8-bd16e755f5a7" alt="isadora-kimura" width="300"/></a></td>
+    <td colspan="2" align="center"><a href="https://www.linkedin.com/in/ludmilapontremolez?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAAAS36jIBreHBT8O4uwoN2-SoSsBt-NFbcLk&lipi=urn%3Ali%3Apage%3Ad_flagship3_search_srp_all%3BFggpRG4PRJaJJ7O0oCGykw%3D%3D"><img src="https://github.com/VelezReyes/tech-fellows-col-2024/assets/92340758/e3ec7e6a-5c8a-443e-9fb4-a2e2e4cb1a49" alt="ludmila-p" width="200"/></a></td>
+    <td colspan="2" align="center"><a href="https://www.linkedin.com/in/isadorakimura?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAAAYlXcYBWcecULePhcN-RlXQJwouxPl_Qus&lipi=urn%3Ali%3Apage%3Ad_flagship3_search_srp_all%3BkjCW6RlEQvGhlIODqzQwJA%3D%3D"><img src="https://github.com/VelezReyes/tech-fellows-col-2024/assets/92340758/b0119faa-2fb5-4c09-96f8-bd16e755f5a7" alt="isadora-kimura" width="200"/></a></td>
   </tr>
 </table>
 
