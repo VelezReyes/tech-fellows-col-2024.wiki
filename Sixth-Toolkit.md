@@ -25,13 +25,28 @@ Join us on this journey to elevate your questioning skills, fostering a deeper u
 
 # Guests
 
-
-<p align="center">
-<img width="1400" alt="all guests images" src="https://github.com/VelezReyes/tech-fellows-col-2024/assets/92340758/ebcc261f-27fc-432e-8f18-3e2c7c98c6d7">
-<p/>
+<table>
+  <tr>
+    <td><a href="https://www.linkedin.com/in/matiashoyl?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAAAs1-FsBGJI9ZXNduvt6SOwIVPNb0Z340WE&lipi=urn%3Ali%3Apage%3Ad_flagship3_search_srp_all%3BIxyFRj7sRG6mH%2Fo6M8KxXQ%3D%3D"><img src="https://github.com/VelezReyes/tech-fellows-col-2024/assets/92340758/8e7bc836-ef28-4311-9c30-14a61192f580" alt="matias-hoy"/></a></td>
+    <td><a href="https://www.linkedin.com/in/diego-sierra-huertas?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAAA-I284BEd8cb3s968va4iv6LTdeEmmdIIQ&lipi=urn%3Ali%3Apage%3Ad_flagship3_search_srp_all%3Bo8YlbZNcRSa97KgF%2Bcqdqw%3D%3D"><img src="https://github.com/VelezReyes/tech-fellows-col-2024/assets/92340758/9d645e9c-a91d-4288-8aae-3cf128a52b53" alt="diego-sierra"/></a></td>
+    <td><a href="https://www.linkedin.com/in/daniel-jimenez-mejia?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAAApt3FwB7s6TbPQZORXkp8eUk4Zzsau8cig&lipi=urn%3Ali%3Apage%3Ad_flagship3_search_srp_all%3BGWAQDTyNTZ%2BDZiYNLNSRyA%3D%3D"><img src="https://github.com/VelezReyes/tech-fellows-col-2024/assets/92340758/1260e95c-1e90-40bb-ac93-012d668c83db" alt="daniel-jimenez"/></a></td>
+    <td><a href="https://www.linkedin.com/in/oscar-pena-cabra?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAAAvYnoABumKBYZtn5x9CZuEgd3dOpRqtrCM&lipi=urn%3Ali%3Apage%3Ad_flagship3_search_srp_all%3BF%2BN5AxUoRv%2BsrMkrC0tP9Q%3D%3D"><img src="https://github.com/VelezReyes/tech-fellows-col-2024/assets/92340758/5504ecdf-781e-4930-a8c2-adc73c8157d8" alt="oscar-penna"/></a></td>
+  </tr>
+  <tr>
+    <td><a href="https://www.linkedin.com/in/buritica?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAAATJSGUBTjSmjTZX0eQyxj0fF1wNmlEqqng&lipi=urn%3Ali%3Apage%3Ad_flagship3_search_srp_all%3B11hdpYyfTmaFNwfbOAdeHA%3D%3D"><img src="https://github.com/VelezReyes/tech-fellows-col-2024/assets/92340758/180e1326-a6ad-4eb2-8722-8562eb3fd5f1" alt="juan-pablo"/></a></td>
+    <td><a href="https://www.linkedin.com/in/lamarino?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAAAAIBBsBlxNR1GgMGGY2KcoLJMySlkhR80U&lipi=urn%3Ali%3Apage%3Ad_flagship3_search_srp_all%3B7rWCTbOzS1i7Lz5XYp2khg%3D%3D"><img src="https://github.com/VelezReyes/tech-fellows-col-2024/assets/92340758/663cd1c7-2d36-41b9-8416-bb78206f9f91" alt="laura-marino"/></a></td>
+    <td><a href="https://www.linkedin.com/in/maluta?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAAAMjtEMBgxXC8WIKbqhvzIViIL-bjW_7E3k&lipi=urn%3Ali%3Apage%3Ad_flagship3_search_srp_all%3BWFeiFXhVQQqlUdRohXMKjA%3D%3D"><img src="https://github.com/VelezReyes/tech-fellows-col-2024/assets/92340758/b5da7c7a-05d3-4e21-848f-55b8327a0598" alt="tiago-maluta"/></a></td>
+    <td><a href="https://www.linkedin.com/in/leonardo-ribeiro-de-castro-carvalho-736b0a46?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAAAnGa5oBaagLTNZljKKK7wJSVcJbqqRcsNE&lipi=urn%3Ali%3Apage%3Ad_flagship3_search_srp_all%3B2UNL2BcIRwaHm0jRktJ2Xw%3D%3D"><img src="https://github.com/VelezReyes/tech-fellows-col-2024/assets/92340758/b03c100c-6d39-449e-9677-93408574cbfb" alt="leonardo-calvarho"/></a></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><a href="https://www.linkedin.com/in/ludmilapontremolez?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAAAS36jIBreHBT8O4uwoN2-SoSsBt-NFbcLk&lipi=urn%3Ali%3Apage%3Ad_flagship3_search_srp_all%3BFggpRG4PRJaJJ7O0oCGykw%3D%3D"><img src="https://github.com/VelezReyes/tech-fellows-col-2024/assets/92340758/e3ec7e6a-5c8a-443e-9fb4-a2e2e4cb1a49" alt="ludmila-p" width="300"/></a></td>
+    <td colspan="2" align="center"><a href="https://www.linkedin.com/in/isadorakimura?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAAAYlXcYBWcecULePhcN-RlXQJwouxPl_Qus&lipi=urn%3Ali%3Apage%3Ad_flagship3_search_srp_all%3BkjCW6RlEQvGhlIODqzQwJA%3D%3D"><img src="https://github.com/VelezReyes/tech-fellows-col-2024/assets/92340758/b0119faa-2fb5-4c09-96f8-bd16e755f5a7" alt="isadora-kimura" width="300"/></a></td>
+  </tr>
+</table>
 
 ## Tech Fellows Take-Aways
 
+The Fellows had a significant meeting with various leaders of the tech industries, and that is what surprised them the most.
 
 ![diego-take-away](https://github.com/VelezReyes/tech-fellows-col-2024/assets/92340758/d5ad57ee-2fae-41fb-aed1-a27c8db102f3)
 
