@@ -10,5 +10,5 @@
 - [Toolkit 2](https://github.com/VelezReyes/tech-fellows-col-2024/wiki/Second-Week-Toolkit)
 - [Toolkit 3](https://github.com/VelezReyes/tech-fellows-col-2024/wiki/Third-Week-Toolkit)
 - [Toolkit 4](https://github.com/VelezReyes/tech-fellows-col-2024/wiki/Fourth-Week-Toolkit)
-- [Toolkit 5]https://github.com/VelezReyes/tech-fellows-col-2024/wiki/Fifth-Week-Toolkit)
+- [Toolkit 5](https://github.com/VelezReyes/tech-fellows-col-2024/wiki/Fifth-Week-Toolkit)
 - [Toolkit 6](https://github.com/VelezReyes/tech-fellows-col-2024/wiki/Sixth-Week-Toolkit)
