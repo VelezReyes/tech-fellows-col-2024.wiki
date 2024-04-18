@@ -51,7 +51,7 @@ You can check their LinkedIn profile on his photo.
 The Fellows had a significant meeting with various leaders of the tech industries, and that is what surprised them the most.
 
 <p align="center">
-<img width="500" alt="meeting with city of background" src="https://github.com/VelezReyes/tech-fellows-col-2024/assets/92340758/d5ad57ee-2fae-41fb-aed1-a27c8db102f3"/>
+<img width="500" alt= “Me impactó cómo dos mujeres con antecedentes tan impresionantes compartieron sus sentimientos de inseguridad ante nuevos desafíos. Enfatizaron la importancia de la salud mental y la necesidad de una red de apoyo sólida y comprensiva. Subrayaron que, sin importar el nivel, siempre habrá alguien que sepa más que tú y esa persona puede ser una fuente invaluable de ayuda y apoyo.” src="https://github.com/VelezReyes/tech-fellows-col-2024/assets/92340758/d5ad57ee-2fae-41fb-aed1-a27c8db102f3"/>
 <p/>
 
 
