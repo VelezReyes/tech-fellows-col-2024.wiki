@@ -226,8 +226,8 @@ Of course, this rule will not _always_ hold, and there are things even we don't 
 For live coding/technical interviews, keep these tips in mind about your behavior:
 
 *Communicate Clearly and Effectively:*
-Explain your thought process as you solve problems. This not only shows your logical approach but also helps the interviewer understand your methodology.
-Be clear and concise in your explanations. Avoid overly technical jargon unless it's necessary and you are sure the interviewer will understand.
+- Explain your thought process as you solve problems. This not only shows your logical approach but also helps the interviewer understand your methodology.
+- Be clear and concise in your explanations. Avoid overly technical jargon unless it's necessary and you are sure the interviewer will understand.
 
 *Be Honest About Your Skill Level:*
 - If you encounter a question or a technology that you are not familiar with, it’s better to be honest about it rather than trying to bluff your way through. You can express your willingness to learn or discuss how you would approach learning it. It's really okay to say "actually, I'm not that familiar with this! But _this_ is what I do know :)"
