@@ -220,3 +220,29 @@ Because your applications are being created for educational purposes with minima
 Part of engineering in the real world is managing your infrastructure costs... deploying code is not free! Additionally, this will be great input for making your architectural choices. We encourage you to use the free tier whenever possible, and look for the smallest possible deployment. 
 
 Of course, this rule will not _always_ hold, and there are things even we don't foresee! Please stay in communication with us if you expect your spend to go over the limit.
+
+### Technical Interview Tips
+
+For live coding/technical interviews, keep these tips in mind about your behavior:
+
+*Communicate Clearly and Effectively:*
+Explain your thought process as you solve problems. This not only shows your logical approach but also helps the interviewer understand your methodology.
+Be clear and concise in your explanations. Avoid overly technical jargon unless it's necessary and you are sure the interviewer will understand.
+
+*Be Honest About Your Skill Level:*
+- If you encounter a question or a technology that you are not familiar with, it’s better to be honest about it rather than trying to bluff your way through. You can express your willingness to learn or discuss how you would approach learning it. It's really okay to say "actually, I'm not that familiar with this! But _this_ is what I do know :)"
+- This shows integrity and a growth mindset, which are highly appreciated by employers.
+
+*Ask Clarifying Questions:*
+- If a problem statement is not clear or if you need more information, don’t hesitate to ask. This demonstrates your attention to detail and ensures you fully understand the task before diving in.
+- Asking questions can also show your interest in the role and the company, which can be viewed positively by interviewers.
+
+*Handle Feedback Positively:*
+- Sometimes, interviewers provide hints or correct your approach during the interview. Welcome such feedback positively and incorporate it into your problem-solving process.
+- This shows that you are receptive to feedback and adaptable, qualities that are crucial in a collaborative work environment.
+
+While you are answering a question (live coding, technical question), try to practice these behaviors in your responses:
+- While solving a technical question, it's beneficial to think out loud. This not only keeps the interviewer in the loop about your approach but also demonstrates your problem-solving process.
+- Explain each step as you go, including why you chose a particular method or tool. This can help the interviewer understand your decision-making process and might also prompt helpful feedback.
+- Don't hesitate to ask the interviewer questions if something about the problem is unclear or if you think there might be multiple interpretations. This shows that you are thorough and want to ensure you are working towards the correct solution.
+- Always clarify your approach before diving deep into coding. Outline your proposed solution and ask the interviewer if they agree with your direction. This can prevent misunderstandings and save time by avoiding unnecessary work.
