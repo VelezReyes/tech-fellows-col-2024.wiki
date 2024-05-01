@@ -58,6 +58,7 @@ But all this started from a place, a place with which you might identify. Achiev
 ## Self-Reflection Exercise
 
 How would you define technological progress for society?
+
 What problems are worth solving for society?
 
 <!--resources-->
