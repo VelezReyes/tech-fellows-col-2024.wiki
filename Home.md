@@ -101,7 +101,7 @@ These are your _assigned_ home groups, but they are subject to change in March. 
 
 * [Maribel Corrales](https://www.linkedin.com/in/maribelcorrales/), lead & designer
 * [Debora Rebecchi](https://www.linkedin.com/in/deborarebecchi/), facilitator & psychosocial space holder
-* Karen Sun, nerd
+* [Karen Sun](https://www.linkedin.com/in/karenysun/), nerd
 * [Pablo Velasquez](http://pablovem.com), head EIR
 * [David Parra](https://www.linkedin.com/in/davidc-parrar/), EIR
 * [Daniela Varela Tabares](https://www.linkedin.com/in/daniela-varela-b69799169/), EIR
