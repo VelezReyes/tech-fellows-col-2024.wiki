@@ -12,3 +12,4 @@
 - [Connecting with Others 🧑🏽‍🤝‍🧑🏽](https://github.com/VelezReyes/tech-fellows-col-2024/wiki/Fourth-Week-Toolkit)
 - [Connecting with the Business Model](https://github.com/VelezReyes/tech-fellows-col-2024/wiki/Fifth-Week-Toolkit)
 - [How to Ask Genuine Questions](https://github.com/VelezReyes/tech-fellows-col-2024/wiki/Sixth-Week-Toolkit)
+- [How to find your path and contribute to the development of society?](https://github.com/VelezReyes/tech-fellows-col-2024/wiki/Seventh-Week-Toolkit)
