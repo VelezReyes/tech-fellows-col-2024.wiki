@@ -1,6 +1,6 @@
 # Taking your LinkedIn to the next level and preparing for interviews.
 
-It's important to grow, learn, but also to present yourself and create a [personal brand]. This journey requires two tools that you'll need a lot: your CV and LinkedIn. These will get you to the interview, but before you get there, let's start with that. 
+It's important to grow, learn, but also to present yourself and create a [personal brand]🌟. This journey requires two tools that you'll need a lot: your CV and LinkedIn. These will get you to the interview, but before you get there, let's start with that. 
 
 [A person navigating through a career path, with a CV and LinkedIn symbolized as stepping stones leading to an interview room or a successful career destination.]
 
@@ -8,11 +8,11 @@ It's important to grow, learn, but also to present yourself and create a [person
 
 [Image of CV]
 
-Your resume is one of the most important documents in your job search. Ensure that it's adaptable; always have a quick way to tailor your CV to the requirements of the type of company or specific company you're applying to. It's not about lying or inventing things, but if you're applying to a design-related company or position, you might highlight more your related education and experience. On the other hand, if the company or position is more focused on backend code or databases, you could do the same.
+Your resume is one of the most important documents in your job search 📃. Ensure that it's adaptable; always have a quick way to tailor your CV to the requirements of the type of company or specific company you're applying to. It's not about lying or inventing things, but if you're applying to a design-related company or position, you might highlight more your related education and experience. On the other hand, if the company or position is more focused on backend code or databases, you could do the same 😎.
 
 You should also consider that many companies or recruiters use software to process the resumes of hundreds or thousands of applicants (they have a lot of work and little time). These platforms, called ATS (Applicant Tracking System), process certain formats, and resumes must meet a condition for the ATS to read them perfectly. [Here's a guide to building your CV] (and also your LinkedIn) that's ATS-proof and can help you make the most of it. You can also find [templates].
 
-There's no magic formula, but here are some best practices for creating an effective CV:
+There's no magic formula 🪄, but here are some best practices for creating an effective CV:
 
 ### Basic Information
 
@@ -36,7 +36,7 @@ There's no magic formula, but here are some best practices for creating an effec
 
 3. Avoid Spelling Errors: Thoroughly review your CV to avoid typographical and grammatical errors.
 
-4. Include Quantifiable Results: Whenever possible, provide data or figures to support your achievements.
+4. Include Quantifiable Results 🔢: Whenever possible, provide data or figures to support your achievements.
 
 Photo or Not? In some places, the use of a photo is avoided to prevent biases, but if you have or want to use one, ensure that biases work in your favor. Always remember, you should make the recruiter's job as easy as possible, so try to keep your CV to one page and avoid excessive decoration (unless you're a designer).
 
