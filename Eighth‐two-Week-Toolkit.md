@@ -69,15 +69,15 @@ Here some advises from a real startup.
 
 Interviewers often start with light questions to put the candidate at ease, such as asking about their weekend or recent activities 👍🏽.
 
-<img width="500" alt="typical_1" src="https://github.com/VelezReyes/tech-fellows-col-2024/assets/92340758/035452fd-6b46-44ba-ad4f-03a8d5c09f2b">
+<img width="700" alt="typical_1" src="https://github.com/VelezReyes/tech-fellows-col-2024/assets/92340758/035452fd-6b46-44ba-ad4f-03a8d5c09f2b">
 
 Preparation: It’s important to arrive well prepared, with prior knowledge about the company and clarity about what is offered and expected.
 
-<img width="500" alt="typical_2" src="https://github.com/VelezReyes/tech-fellows-col-2024/assets/92340758/74b9d617-ee38-4616-8878-4ec5515a1ee2">
+<img width="700" alt="typical_2" src="https://github.com/VelezReyes/tech-fellows-col-2024/assets/92340758/74b9d617-ee38-4616-8878-4ec5515a1ee2">
 
 **Communication**: Candidates are encouraged to ask questions if something is unclear or if they would like more information about the company or position, which demonstrates interest and proactivity.
 
-<img width="500" alt="typical_3" src="https://github.com/VelezReyes/tech-fellows-col-2024/assets/92340758/17928cc5-b375-458f-bb95-24691ef8dcfb">
+<img width="700" alt="typical_3" src="https://github.com/VelezReyes/tech-fellows-col-2024/assets/92340758/17928cc5-b375-458f-bb95-24691ef8dcfb">
 
 **Interview Environment**:
 
@@ -103,7 +103,7 @@ Although people in technical roles are generally introverted, candidates should 
 
 **Screening or Cultural Fit**:
 
-<img width="500" alt="screaning" src="https://github.com/VelezReyes/tech-fellows-col-2024/assets/92340758/67a5e7d7-76ef-4476-8c76-fc672b211002">
+<img width="700" alt="screaning" src="https://github.com/VelezReyes/tech-fellows-col-2024/assets/92340758/67a5e7d7-76ef-4476-8c76-fc672b211002">
 
 **Interview with specific area**:
 
@@ -113,13 +113,13 @@ This interview assesses the candidate's specific skills and how they align with 
 
 - Demonstration of enthusiasm: Show passion for the technology and the role. Discuss how you stay current with emerging trends and technologies..
 
-<img width="500" alt="interview" src="https://github.com/VelezReyes/tech-fellows-col-2024/assets/92340758/6225dbaf-6f8e-43ca-a060-016c6d7bc536">
+<img width="700" alt="interview" src="https://github.com/VelezReyes/tech-fellows-col-2024/assets/92340758/6225dbaf-6f8e-43ca-a060-016c6d7bc536">
 
 **Technical Interview**:
 
 ![technical interview](https://github.com/VelezReyes/tech-fellows-col-2024/assets/92340758/c4b63bdd-7e66-4d3f-8473-b4c423675aff)
 
-<img width="500" alt="tecnical" src="https://github.com/VelezReyes/tech-fellows-col-2024/assets/92340758/a50310ff-474f-4638-8298-f04c6d7c97ce">
+<img width="700" alt="tecnical" src="https://github.com/VelezReyes/tech-fellows-col-2024/assets/92340758/a50310ff-474f-4638-8298-f04c6d7c97ce">
 
 **Final or leadership interview**:
 
