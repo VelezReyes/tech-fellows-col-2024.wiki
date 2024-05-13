@@ -2,15 +2,15 @@
 
 It's important to grow, learn, but also to present yourself and create a [personal brand]🌟. This journey requires two tools that you'll need a lot: your CV and LinkedIn. These will get you to the interview, but before you get there, let's start with that. 
 
-[A person navigating through a career path, with a CV and LinkedIn symbolized as stepping stones leading to an interview room or a successful career destination.]
+![carrier path](https://github.com/VelezReyes/tech-fellows-col-2024/assets/92340758/a6ada586-b36c-4015-a048-a1208fa8324c)
 
 ## Preparation of CV
 
-[Image of CV]
+![cv image](https://github.com/VelezReyes/tech-fellows-col-2024/assets/92340758/a46c5520-2caf-40c6-8140-e1b70c20247d)
 
-Your resume is one of the most important documents in your job search 📃. Ensure that it's adaptable; always have a quick way to tailor your CV to the requirements of the type of company or specific company you're applying to. It's not about lying or inventing things, but if you're applying to a design-related company or position, you might highlight more your related education and experience. On the other hand, if the company or position is more focused on backend code or databases, you could do the same 😎.
+Your resume is one of the most important documents in your job search 📃. Ensure that it's adaptable; always have a quick way to tailor your CV to the requirements of the type of company or specific company you're applying to. It's not about lying or inventing things, but if you're applying to a design-related company or position 👩🏽‍🎨, you might highlight more your related education and experience. On the other hand, if the company or position is more focused on backend code or databases, you could do the same 😎.
 
-You should also consider that many companies or recruiters use software to process the resumes of hundreds or thousands of applicants (they have a lot of work and little time). These platforms, called ATS (Applicant Tracking System), process certain formats, and resumes must meet a condition for the ATS to read them perfectly. [Here's a guide to building your CV] (and also your LinkedIn) that's ATS-proof and can help you make the most of it. You can also find [templates].
+You should also consider that many companies or recruiters use software to process the resumes of hundreds or thousands of applicants 📄📦(they have a lot of work and little time). These platforms, called ATS 🤖(Applicant Tracking System), process certain formats, and resumes must meet a condition for the ATS to read them perfectly. [Here's a guide to building your CV] (and also your LinkedIn) that's ATS-proof and can help you make the most of it. You can also find [templates].
 
 There's no magic formula 🪄, but here are some best practices for creating an effective CV:
 
@@ -18,15 +18,15 @@ There's no magic formula 🪄, but here are some best practices for creating an 
 
 - **Name and Contact:** Make sure to include your full name, phone number, and a professional email address. Always place this information in a highly visible location. Also, state your job title or role for easy identification (e.g., Software Engineer).
 
-- **Profile or Professional Summary:** Provide a brief description summarizing your skills, experience, and professional goals. Highlight what you've done, what you currently do, and what you aspire to do.
+- **Profile or Professional Summary:** Provide a brief description summarizing your skills, experience, and professional goals. Highlight what you've done, what you currently do, and what you aspire to do 🌞.
 
-- **Education:** Detail your academic background, including institutions attended, degrees obtained, and graduation dates.
+- **Education:** Detail your academic background, including institutions attended, degrees obtained, and graduation dates 🎓.
 
-- **Work Experience:** List your previous jobs in reverse chronological order. Include the company name, dates of employment, job title, and a list of achievements and responsibilities. Describe your accomplishments within each role, giving context to your duties and demonstrating why they were important and what you achieved.
+- **Work Experience:** List your previous jobs in reverse chronological order. Include the company name, dates of employment, job title, and a list of achievements and responsibilities. Describe your accomplishments within each role, giving context to your duties and demonstrating why they were important and what you achieved ⛏️.
 
 - **Skills:** Enumerate relevant technical and soft skills for the position. You don't need to indicate proficiency levels; ensure you specifically list those in which you excel.
 
-- **Languages:** Indicate the languages you speak and your proficiency level. Additionally, you can demonstrate language proficiency by writing your CV in English or including relevant certifications.
+- **Languages:** Indicate the languages you speak and your proficiency level. Additionally, you can demonstrate language proficiency by writing your CV in English or including relevant certifications ✍🏽.
 
 ### Tips for Improving your CV
 
@@ -34,11 +34,11 @@ There's no magic formula 🪄, but here are some best practices for creating an 
 
 2. Use Action Verbs: Start each bullet point with an action verb to emphasize your accomplishments (e.g., "led," "developed," "managed").
 
-3. Avoid Spelling Errors: Thoroughly review your CV to avoid typographical and grammatical errors.
+3. Avoid Spelling Errors: Thoroughly review your CV to avoid typographical and grammatical errors ✍🏽.
 
 4. Include Quantifiable Results 🔢: Whenever possible, provide data or figures to support your achievements.
 
-Photo or Not? In some places, the use of a photo is avoided to prevent biases, but if you have or want to use one, ensure that biases work in your favor. Always remember, you should make the recruiter's job as easy as possible, so try to keep your CV to one page and avoid excessive decoration (unless you're a designer).
+Photo or Not? 📴 In some places, the use of a photo is avoided to prevent biases, but if you have or want to use one, ensure that biases work in your favor. Always remember, you should make the recruiter's job as easy as possible, so try to keep your CV to one page and avoid excessive decoration (unless you're a designer).
 
 ![biases](https://github.com/VelezReyes/tech-fellows-col-2024/assets/92340758/d1a0eb01-8a3b-4f17-a35c-66255e4901bd)
 
