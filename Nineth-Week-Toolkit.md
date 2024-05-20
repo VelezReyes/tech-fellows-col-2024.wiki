@@ -30,7 +30,7 @@ And although many of these sources of meaning can be in personal factors, often 
 
 These spaces for understanding how to make sense of things can be achieved through listening to others. There are people who have dedicated much of their time to researching, exploring, and learning about how to build purposeful lives, and one such author that Mauricio recommends is [Daniel Schmachtenberger], [here] are some of his main ideas around seeking meaningful actions for ourselves and others.
 
-<img width="400" alt="source_meaning" src="https://github.com/VelezReyes/tech-fellows-col-2024/assets/92340758/a26a45e1-e0d1-428e-a506-1ab5252e7669">
+<img width="600" alt="source_meaning" src="https://github.com/VelezReyes/tech-fellows-col-2024/assets/92340758/a26a45e1-e0d1-428e-a506-1ab5252e7669">
 
 ### Sources of Meaning
 
@@ -54,7 +54,7 @@ As Miguel mentioned, this could be related to the criteria you face when making 
 
 But it is very important that you have a good self-awareness, so you can understand what your limits are. This is achieved by being very honest and having experiences that allow you to explore those lesser-known elements of yourself. It also involves knowing and understanding others' perspectives, recognizing that others exist and that might be where my scope of action ends, by knowing my limits. Your emotions will be a good guide along with your present and future experiences.
 
-<img width="400" alt="feelings" src="https://github.com/VelezReyes/tech-fellows-col-2024/assets/92340758/b8ff9f88-e275-49fd-a249-b5cf9a7864f7">
+<img width="600" alt="feelings" src="https://github.com/VelezReyes/tech-fellows-col-2024/assets/92340758/b8ff9f88-e275-49fd-a249-b5cf9a7864f7">
 
 Emotions are often labeled as good or bad, but in reality, they are messengers and reminders of something that matters to us or is happening. It's important to delve deeper into understanding our [emotions] and to take the time to reflect on their meaning in different situations. Often, when we feel intense emotions, it is because one or several of our values have been violated or enhanced. For example, you might feel frustrated and angry because someone plays music at a very high volume late at night, but it may not be because you dislike the music, but because your value related to being considerate feels violated, as it seems those other people are not being considerate of others.
 
