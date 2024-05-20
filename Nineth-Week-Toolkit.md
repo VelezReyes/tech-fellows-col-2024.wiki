@@ -1,66 +1,69 @@
-# Creando significado
+# Creating Meaning
 
-Hemos trabajado mucho en encontrar el sentido, darle significado y ver qué es lo que nos importa. Este camino nos ha llevado por diferentes parte de nosotros mismo, de los demás, de nuestro entorno y de los retos que vamos a enfrentar. Seguro hemos notado que se puede hacer algo más que buscar el significado, podemos crearlo en las cosas y proyectos que nos importa. 
+We have worked hard on finding meaning, giving it significance, and identifying what matters to us. This journey has taken us through different parts of ourselves, others, our environment, and the challenges we are going to face. We have surely noticed that there is more to do than just seeking meaning; we can create it in the things and projects that are important to us.
 
-Por eso Mauricio nos ayudará en este proceso con muchas ideas de los Tech Fellows.
+For this reason, Mauricio will assist us in this process with many ideas from the Tech Fellows.
 
 [Introduction of Mars ]
 
-## How I might create meaning spaces in my life?
+## How I Might Create Meaning Spaces in My Life?
 
-Estos elementos están conectados con nuestras aspiraciones más altas, que daría mucho más significado a nuestras vidas. Es una forma de encontrar practicas que se conviertan en nuestras extrellas del norte 🌟. Esto puede ser un poco ambiguos, pero podemos buscar un poco dentro de [meaningful experiences] que nosotros hayamos vivido. Esas experiencias que nos dejaron un recuerdo muy intenso y agradable. La forma en la que tu prefieres usar tu tiempo. O por lo menos a las [ideas] que más le dedicamos tiempo. 
+These elements are connected with our highest aspirations, which would give much more meaning to our lives. It’s a way to find practices that become our North Stars 🌟. This might be a bit ambiguous, but we can look a little within [meaningful experiences] that we have lived. Those experiences that left us with a very intense and pleasant memory. The way in which you prefer to use your time. Or at least to the [ideas] that we dedicate the most time to.
 
-> "El proposito de la vida es una vida con proposito".
+> "The purpose of life is a life with purpose."
 >
 > Daniel.
 
-Pero no siempre este significado se va a lo que más hacemos o invertimos el tiempo, también está en que tan relevante resulta para nuestros objetivo y nuestras vidas.
+But meaning doesn't always align with what we do most or where we invest our time; it's also about how relevant it is to our goals and our lives.
 
-> "Hace unos años yo estuve varios meses de mi vida jugando principalmente video juegos. Pero me detuve y dije que no quería seguir en estoy comence a aprender inglés de manera más activa y sobre finazas. Esto me hizo entender que me gusta mucho aprender consas nuevas, al mismo tiempo me di cuenta que puedo tener control de mis deciones y llevar mi camino de vida hacia dónde quiero"
+> "A few years ago, I spent several months of my life mostly playing video games. But I stopped and said that I didn't want to continue with that; I began to learn English more actively and about finances. This made me realize that I really enjoy learning new things, and at the same time, I realized that I can have control over my decisions and steer my life path towards where I want."
 >
 > Mateo.
 
-Y aunque muchas de estás fuentes de significado puede estar en factores personales, en muchas ocaciones nosotros las encontramos en la interacción y apoyo a los otros. 
+And although many of these sources of meaning can be in personal factors, on many occasions, we find them in the interaction and support of others.
 
-> Yo tuve un tiempo dónde tuve abundancia y no me sentía completa, me metí a la cruz roja (voluntaria) y me di cuenta que los problemas que uno tienen no son tan grandes como lo de los demás que sufren situaciones de desastre o desamparo. Personas que apenas logran su mínimo vital y que ir a trabajar con la comunidad y poder cambiarles un ratico a estás otras personas. 
+And although many of these sources of meaning can be in personal factors, often we find them in the interaction and support for others.
+
+> "There was a time when I had abundance and yet felt unfulfilled. I joined the Red Cross as a volunteer and realized that the problems I had were not as significant as those of others suffering from disaster or neglect. People who barely manage to meet their basic needs, and going to work with the community and being able to change these other people’s lives for a while."
 >
-> María Fernanda. 
+> María Fernanda.
 
-Estos espacios de entender como darle sentido a las cosas se puede lograr mediante la escucha de los otros. Hay personas que han dedicado mucho de su tiempo en investigar, explorar y conocer sobre como construir vidas con propositos y es justo un autor que Mauricio nos recomienda [Daniel Schmachtenberger], [here] algunas de sus principales ideas al rededor de buscar acciones significativas para nosotros y los demás. 
+These spaces for understanding how to make sense of things can be achieved through listening to others. There are people who have dedicated much of their time to researching, exploring, and learning about how to build purposeful lives, and one such author that Mauricio recommends is [Daniel Schmachtenberger], [here] are some of his main ideas around seeking meaningful actions for ourselves and others.
 
 <img width="400" alt="source_meaning" src="https://github.com/VelezReyes/tech-fellows-col-2024/assets/92340758/a26a45e1-e0d1-428e-a506-1ab5252e7669">
 
 ### Sources of Meaning
 
-El framework que vimos en la imagen anterior nos da un camino de como podemos afrontar esto, **Being**, **Doing** and **Becoming**. 
+The framework we saw in the previous image gives us a path on how we can face this: **Being**, **Doing**, and **Becoming**.
 
-- **Being** : Es encontrar un significado y un proposito en las cosas de la vida, en muchas ocaciones esto tiene que ver con las pequeñas cosas de la vida. Además de econtrar una forma fundamental de poder construir estás pequeñas bellas cosas. Esto te permite apreciar lo bello de la vida y lo simple en esta. Como disfrutar de un atarder y está capacidad de estar en el momento ([being]), de mantenerte presente. Entre más capacidad encontremos de estar, más significado tendrá la vida.
+    Being: It's about finding meaning and purpose in life's things, often related to the little things in life. Besides finding a fundamental way to build these small beautiful things. This allows you to appreciate the beauty of life and its simplicity. Like enjoying a sunset and this ability to be in the moment ([being]), to stay present. The more ability we find to be, the more meaningful life will become.
 
-- **Doing** : Being es apreciar y Doing es incrementar la belleza de la vida. Al mismo tiempo esto aumenta la capacidad de que tu aumentes tu capacidad de apreciar lo bello de la vida. Por ejemplo lo que hizo Mateo al decidir iniciar aprender algo nuevo, pero solo cuando encontro algo significativo que hacer y es ahí en dónde encuentras el proposito de vida. Hacer lo qur te importa. 
+- **Doing**: Being is about appreciating, and Doing is about enhancing the beauty of life. At the same time, this increases your capacity to appreciate the beauty of life. For example, what Mateo did by deciding to start learning something new, but only when he found something meaningful to do, and that's where you find the purpose of life. Doing what matters to you.
 
-- **Coherence** : La coherencia le da crecimiento no a la belleza sino al signiicado que a su aumenta la capacidad de apreciar y estar. Esto nace los valores base que tienes y estos le abren caminos a los demás significados que puedan aparecer. Por eso si no sigues tu valores de manera coherente en tus acciones, vas a sentirte frustrados y sin mucho sentido de vida. Lo que podemos hacer para evitar esto es alinear nuestro trabajo y proyectos con nuestros valores ([how?]).
+- **Coherence**: Coherence provides growth not to beauty but to the meaning that in turn increases the capacity to appreciate and be. This stems from the core values you hold, and these values pave the way for other meanings that may emerge. Therefore, if you do not follow your values coherently in your actions, you will feel frustrated and without much sense of life. What we can do to avoid this is to align our work and projects with our values ([how?]).
 
 ![Snoopy](https://github.com/VelezReyes/tech-fellows-col-2024/assets/92340758/5ba8eb05-d904-4933-adc2-041664906f7c)
 
-### Cómo indentificar los valores y por qué son importantes?
+### How to Identify Your Values and Why Are They Important?
 
-Cómo nos comentó Miguel, esto podría ver con los criterios que tu encaras a la hora de enfrentar decisiones difíciles y de especial manera cuando la decisión moral es un poco difusa. Indentify or [discover] our [values], puede ser algo difícil, pero es muy probable que sean esas herramientas que te ayuda a tomar desciones de manera muy rápida. 
+As Miguel mentioned, this could be related to the criteria you face when making tough decisions, especially when the moral decision is somewhat blurred. Identifying or [discovering] our [values] can be difficult, but they are likely those tools that help you make decisions very quickly.
 
-> "Son la guía que te lleva por tu vida y te permite entender qué es lo importa en la vida para ti. Así tu puedes ver el mundo más claro cuando priorizas lo que te importa, te permite tener conexiones más significativas con las personas y lo que haces 🧭"
+> "They are the guide that leads you through your life and allows you to understand what matters in life for you. This way, you can see the world more clearly when you prioritize what matters to you, it allows you to have more meaningful connections with people and what you do 🧭"
 >
 > David.
 
-Pero es muy importante que tengas un buen autoconocmiento de ti mismo, para comprendas cuales son tus límites, esto lo logras siendo muy honesto y teniendo experiencias que te permitan explorar esos elementos poco conocidos de ti mismo. También es conocer y tener la percepción del otro, saber que el otro está y el también existe y ahí es dónde podría terminar mi espacio de acción, conociendo mis límites. Tus emociones van a ser una buena guía junto a tus experiencias presentes y futuras. 
+But it is very important that you have a good self-awareness, so you can understand what your limits are. This is achieved by being very honest and having experiences that allow you to explore those lesser-known elements of yourself. It also involves knowing and understanding others' perspectives, recognizing that others exist and that might be where my scope of action ends, by knowing my limits. Your emotions will be a good guide along with your present and future experiences.
 
 <img width="400" alt="feelings" src="https://github.com/VelezReyes/tech-fellows-col-2024/assets/92340758/b8ff9f88-e275-49fd-a249-b5cf9a7864f7">
 
-Las emociones ser algo que muchos calificamos como buenas o malas, pero en realidad son mensajeras y recordatorios de algo que nos importa o pasa. Es importante profundizar en conocer nuestra [emotions] y detenerse a reflexionar sobre su sentido en las diferentes situaciones. Muchas veces cuando sentimos emociones intensas es por que uno o varios de nuestro valores han sido rotos o mejorados. Por ejemplo tu puedes sentirte frustrado y enojado porque alguien coloca música a volumen muy alto y muy tarde en la noche, pero no tiene que ser porque no te guste la musica, sino porque tu valor relacionado con ser considerado se siente roto, pues siente que esas otras personas no son consideradas con los demás.
+Emotions are often labeled as good or bad, but in reality, they are messengers and reminders of something that matters to us or is happening. It's important to delve deeper into understanding our [emotions] and to take the time to reflect on their meaning in different situations. Often, when we feel intense emotions, it is because one or several of our values have been violated or enhanced. For example, you might feel frustrated and angry because someone plays music at a very high volume late at night, but it may not be because you dislike the music, but because your value related to being considerate feels violated, as it seems those other people are not being considerate of others.
 
 ![Emotions](https://github.com/VelezReyes/tech-fellows-col-2024/assets/92340758/fbe3d5bc-64bb-4816-9a91-7610b82a8b03)
 
-Ahora cómo podemos tener una idea más clara de como poder avanzar por este camino, una forma concreta. Aquí en la siguiente imagen de damos un ejemplo de un ejercicio que podrías realizar para coordinar tus objetivos con tus valores preguntandote what, how and why.
+Now, how can we have a clearer idea of how to move forward on this path in a concrete way? In the following image, we give you an example of an exercise you could do to align your goals with your values by asking yourself what, how, and why.
 
-Tener todo esto claro te dara un andamiaje para lograr un crecimiento con sentido de tu vida. Creando pockets de meaning en tu vida manteniendo la pasión de tus metas.
+Having all this clear will give you a framework to achieve meaningful growth in your life. Creating pockets of meaning in your life while maintaining the passion for your goals.
+
 
 <!--Resources-->
 [meaningful experiences]: https://moderntherapist.medium.com/25-examples-of-meaningful-experiences-958dd2ce8c8e
