@@ -60,9 +60,11 @@ Emotions are often labeled as good or bad ❤️, but in reality, they are messe
 
 ![Emotions](https://github.com/VelezReyes/tech-fellows-col-2024/assets/92340758/fbe3d5bc-64bb-4816-9a91-7610b82a8b03)
 
-Now, how can we have a clearer idea of how to move forward on this path in a concrete way? In the previous image, we give you an example of an exercise you could do to align your goals with your values by asking yourself what, how, and why.
+Now, how can we have a clearer idea of how to move forward on this path in a concrete way? In the following image, we give you an example of an exercise you could do to align your goals with your values by asking yourself what, how, and why.
 
-Having all this clear will give you a framework to achieve meaningful growth in your life. Creating pockets of meaning in your life while maintaining the passion for your goals.
+<img width="650" alt="show case" src="https://github.com/VelezReyes/tech-fellows-col-2024/assets/92340758/c7ef4a56-cf9b-4790-9858-5f6da2d17298">
+
+Having all this clear will give you a framework to achieve meaningful growth in your life. Creating pockets of meaning in your life while maintaining the passion for your goals 💜.
 
 
 <!--Resources-->
