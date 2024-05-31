@@ -20,4 +20,28 @@ Primero vamos a hacer un proceso de retrospectiva sobre tu camino. ¿Cuales son 
 
 Ahora puedes ver que has llevando un camino largo con grandes logros que no se veían tan claros en un principio, pero la segmentación en pequeños logros nos ayuda a verlo más claro. Es justo así como debemos reflexionar y construir nuestras metas, entender cómo ingnoramos y olvidamos estos pequeños logros, porque esperamos que esto sean siempre grandes y magnificos. Pero la realidad es que los grandes logros están llenos de pequeños logros y tenerlos en cuenta evita que nos desgastemos pensando que hemos logrado el objetivo o tenido un gran avance. 
 
+![SMART-Fitness-goals](https://github.com/VelezReyes/tech-fellows-col-2024/assets/92340758/45fefb42-88ce-4a42-8bca-82f4aaeffd8f)
+
+Este ejercicio de la imagen que ya hicimos en sesiones previas es una excelente herramienta. Es importante y por eso revisa este [video] pero también es importante [reflect] about our goals y [celebrate] las obtenidas. También te recomendamos este video de [Atomic Habits].
+
+## Es hora que comiences a afirmar qué objetivos tienes.
+
+**Future Me Letter**
+
+We recommend [writing to your future self] as a way to understand yourself a bit better emotionally and psychologically, as well as explore what your goals are at the moment and how your future self might reflect on what you're writing right now. The future me letter can address anything: professional future, dreams, family, thoughts, and reflections. It’s your time to be personal and vulnerable with yourself. 
+
+![writting-abstract](https://github.com/VelezReyes/tech-fellows-col-2024/assets/92340758/0f7975f5-5a76-437e-ad9b-95a101017a2b)
+
+## Ve por tu primer trabajo en Tech
+
+The following platforms ([Awesome Jobs Colombia GitHub]), as well as our LinkedIn and CV guides on this repository, can help you land your first internship. No te *autofiltres* pustula  a las ofertas que veas, lo máximo que puedes perder es tiempo, pero seguro en cada aplicación aprenderas y ejercitarás diferentes habilidades. 
+
+
 <!--Resources-->
+
+[video]: https://www.youtube.com/watch?v=XpKvs-apvOs
+[reflect]: https://www.youtube.com/watch?v=saJ7YtmBNkQ
+[celebrate]: https://www.amparocalandinpsicologos.es/reconocer-y-celebrar-nuestros-logros/
+[Atomic Habits]: https://www.youtube.com/watch?v=PZ7lDrwYdZc
+[Awesome Jobs Colombia GitHub]: https://github.com/suarezafelipe/awesome-jobs-colombia
+[writing to your future self]: https://www.futureme.org/
