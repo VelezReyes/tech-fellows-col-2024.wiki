@@ -1,41 +1,46 @@
 # What is the next?
 
-Ahora has avazando bastante, logrando fortalecer tus habilidades blandas y llevar a otro nivel tu experiencia técnica. Ahora es necesario que como lo hiciste en este camino continues explorando diferentes recursos, evaluandote y estudiando tu entorno para lograr mantenerte en vanguardia. 
+Now you have made significant progress 💪🏽, strengthening your soft skills and taking your technical expertise to another level 🆙. It's now necessary that, as you've done on this journey, you continue to explore different resources, evaluate yourself, and study your environment to keep yourself at the forefront 🤔.
 
-[Imagen de camino] 
+![paths](https://github.com/VelezReyes/tech-fellows-col-2024/assets/92340758/8817d507-b2f7-4374-8c8e-ccf4aaf7832b)
 
-Primero vamos a hacer un proceso de retrospectiva sobre tu camino. ¿Cuales son las metas que te planteaste al iniciar? ¿Cuales de esas metas lograste o en qué punto? Puede que incluso las metas que te planteaste fueran muy altas y no se lograron cumplir tan facilmente o tal vez no hay aun unas metas claras. Esto es algo que nos ha pasado a todos y puede que nos siga pasando, pero no quiere decir que no podamos hacer algo para plantearnos objetivo alcanzables. Esto lo podemos lograr haciendo una pequeña reflexión sobre lo que has trabajado hasta ahora. 
+First, let's undergo a retrospective process on your journey 🎥. What were the goals you set when you started? Which of those goals have you achieved or at what point are you in achieving them? It's possible that even the goals you set were very ambitious and weren't easily accomplished 🥅, or perhaps there aren't clear goals yet. This is something that happens to all of us and may continue to happen, but it doesn't mean we can't do something to set achievable objectives 🏁. We can achieve this by reflecting on what you've worked on so far.
 
-- Aprendiste a darle significado a lo que haces y cómo volver significativas tus actividades. 
-- Ese camino de darle significado a las cosas que haces, puede ver un sendero que te permite contribuir al desarrollo de la sociedad de manera ética. 
-- Ahora seguro sabes cómo indagar más a fondo sobre las otras personas y poder generar un gran impacto. 
-- Exploraste el mundo de la IA dañando cosas y probando con los modelos creando una solución sencilla a un problema. 
-- Tienes más herramientas para enfrentar cada uno de las etapas del proceso de selección y también tienes un CV listo para las mejores empresas y una activa y significativa red de LinkedIn.
-- Para poder tener una perspectiva más clara de cómo lograr los mejores resultados, ya tienes claro la importancia de conectar con el modelo de negocio y comprenderlo a profundidad.
-- Seguro también construiste una app de email la que pudiste mejorar y despluegar de diferentes formas, explorando las opciones cloud que dispone el mercado.
-- Puede que para construir está app hayas podido trabajar en grupo y esto te ayuda a conectar con los otros. 
-- El trabajo en grupo y el contacto con otros que no solo lo técnico es lo importante, qué hay mucho más en las habilidades no técnicas.
-- Volviste en ti y te diste cuenta que no todo está en los demás, sino que también debes velar por tu bienestar. 
-- Iniciaste con una pequeña guía este camino autónomo, con ejercicios que fueron escalando y lograste hacerlos con persistencia. 
+- You learned to give meaning to what you do and how to make your activities significant 🧠.
+- On that path of giving meaning to the things you do, you can see a trail that allows you to contribute to the development of society in an ethical manner 👼🏽.
+- Now, you surely know how to delve deeper into other people's lives and make a great impact 🧑🏽‍🤝‍🧑🏽.
+- You explored the world of AI 🤖 by tinkering with things and experimenting with models 📈, creating a simple solution to a problem.
+- You have more tools to face each stage of the selection process, and you also have a CV 📃 ready for top companies and an active and meaningful LinkedIn network.
+- To gain a clearer perspective on achieving the best results, you now understand the importance of connecting with the business model and comprehending it deeply.
+- You probably also built an email app 📧 that you were able to enhance and deploy in different ways, exploring the cloud ☁️ options available in the market.
+- Perhaps to build this app, you were able to work in a group, which helps you connect with others.
+- Group work and contact with others beyond just the technical aspects are important; there is much more to non-technical skills 🫂.
+- You reflected on yourself and realized that not everything lies in others, but you must also ensure your well-being.
+- You began this autonomous journey with a small guide, with exercises that escalated, and you managed to do them with persistence 💪🏽.
 
-Ahora puedes ver que has llevando un camino largo con grandes logros que no se veían tan claros en un principio, pero la segmentación en pequeños logros nos ayuda a verlo más claro. Es justo así como debemos reflexionar y construir nuestras metas, entender cómo ingnoramos y olvidamos estos pequeños logros, porque esperamos que esto sean siempre grandes y magnificos. Pero la realidad es que los grandes logros están llenos de pequeños logros y tenerlos en cuenta evita que nos desgastemos pensando que hemos logrado el objetivo o tenido un gran avance. 
+Now you can see that you've traveled a long road with great achievements that weren't so clear at the beginning 👍🏽, but breaking them down into small milestones helps us see them more clearly. This is exactly how we should reflect on and build our goals, understanding how we overlook and forget these small achievements because we expect them to always be big and magnificent. But the reality is that big achievements are made up of small victories 🌻, and acknowledging them prevents us from getting worn out thinking that we've achieved the goal or made significant progress.
 
 ![SMART-Fitness-goals](https://github.com/VelezReyes/tech-fellows-col-2024/assets/92340758/45fefb42-88ce-4a42-8bca-82f4aaeffd8f)
 
-Este ejercicio de la imagen que ya hicimos en sesiones previas es una excelente herramienta. Es importante y por eso revisa este [video] pero también es importante [reflect] about our goals y [celebrate] las obtenidas. También te recomendamos este video de [Atomic Habits].
+This exercise of visualizing our progress 👀, which we've done in previous sessions, is an excellent tool. It's important, and that's why I want you to review this [video], but it's also crucial to reflect about our goals and celebrate the ones we've achieved 🥳. I also recommend watching this video on [Atomic Habits] 📪.
 
-## Es hora que comiences a afirmar qué objetivos tienes.
+## It's time for you to start affirming what your goals are.
 
-**Future Me Letter**
+**Future Me Letter 💌**
 
 We recommend [writing to your future self] as a way to understand yourself a bit better emotionally and psychologically, as well as explore what your goals are at the moment and how your future self might reflect on what you're writing right now. The future me letter can address anything: professional future, dreams, family, thoughts, and reflections. It’s your time to be personal and vulnerable with yourself. 
 
 ![writting-abstract](https://github.com/VelezReyes/tech-fellows-col-2024/assets/92340758/0f7975f5-5a76-437e-ad9b-95a101017a2b)
 
-## Ve por tu primer trabajo en Tech
+This exercise will be a good way to track the goals you set for yourself, and you could even write multiple letters for different objectives or ideas you have.
 
-The following platforms ([Awesome Jobs Colombia GitHub]), as well as our LinkedIn and CV guides on this repository, can help you land your first internship. No te *autofiltres* pustula  a las ofertas que veas, lo máximo que puedes perder es tiempo, pero seguro en cada aplicación aprenderas y ejercitarás diferentes habilidades. 
+## Go for your first job in Tech
 
+The following platforms ([Awesome Jobs Colombia GitHub]) 🐱, as well as our LinkedIn and CV guides on this repository, can help you land your first internship 🧑‍💼. Don't filter yourself out from the offers you see; the most you can lose is time, but surely, with each application, you'll learn and exercise different skills.
+
+However, it's also important to continue your education 🎓. You could find countless courses on GitHub from technological platforms like Cisco, IBM, Microsoft, and more that catch your interest. There are plenty of resources available, but what's important is that you have a clear understanding of what you already master and what you want to improve by putting your learning into practice.
+
+Thank you very much for joining us on this project 🚀.
 
 <!--Resources-->
 
