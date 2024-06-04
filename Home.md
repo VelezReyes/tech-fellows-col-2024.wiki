@@ -32,9 +32,8 @@ Below, we will update the syllabus on a rolling basis. The following will be pro
 | 5      | Sixth Week  | [Slides](https://docs.google.com/presentation/d/1ArSj1iJX2yfoBpbmFSWzrepjTCmOdUAztRPga8X1hYI/edit?usp=sharing) | [Link](https://docs.google.com/presentation/d/1dp_ObLpoZRwfsbozhm9AaeKxmM6SaJ3ZnevOv11pejA/edit#slide=id.g2a28fb4b642_0_12) | [Toolkit](https://github.com/VelezReyes/tech-fellows-col-2024/wiki/Fifth-Toolkit-Week) |
 | 6      | Seventh, Eighth and Ninth Week | [Slides](https://docs.google.com/presentation/d/1dp_ObLpoZRwfsbozhm9AaeKxmM6SaJ3ZnevOv11pejA/edit#slide=id.g2a28fb4b642_0_12) | [Link](https://github.com/VelezReyes/tech-fellows-col-2024/wiki/Assignments#week-6---assignments) | [Toolkit](https://github.com/VelezReyes/tech-fellows-col-2024/wiki/Sixth-Toolkit) |
 | 7    | Tenth Week | [Slides](https://docs.google.com/presentation/d/1klNRj4u36YndwqodEDBfsbyGZZ8gIp9V4DFkzbfBAts/edit#slide=id.g1f7c02d0d41_0_71)  |  N/A  | [Toolkit](https://github.com/VelezReyes/tech-fellows-col-2024/wiki/Seventh-Week-Toolkit) |
-| 8    | Eleventh Week | [Slides](https://docs.google.com/presentation/d/1-xq84kZAq288b4PxJfwqDgVoWce8EOrQZIS9EP41MxY/edit?usp=sharing) | Coming Soon! | [[ TBD ]] |
-| 9      | Twelfth Week  | Coming Soon! | Coming Soon! | [[ TBD ]] |
-
+| 8    | Eleventh Week | [Slides](https://docs.google.com/presentation/d/1-xq84kZAq288b4PxJfwqDgVoWce8EOrQZIS9EP41MxY/edit?usp=sharing) | N/A | [Toolkit](https://github.com/VelezReyes/tech-fellows-col-2024/wiki/Nineth-Week-Toolkit) |
+| 9      | Twelfth Week  | N/A | [Reinforcement](https://receptive-gold-36c.notion.site/Skillscheck-0-Follow-on-Practice-Guide-76e982ea4b0640f0a09c25fe4f88cfb6?pvs=4)  | [Toolkit](https://github.com/VelezReyes/tech-fellows-col-2024/wiki/Tenth-Week-Toolkit) |
 
 # Fellows
 
