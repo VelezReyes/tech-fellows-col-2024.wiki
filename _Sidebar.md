@@ -12,4 +12,8 @@
 - [Connecting with Others 🧑🏽‍🤝‍🧑🏽](https://github.com/VelezReyes/tech-fellows-col-2024/wiki/Fourth-Week-Toolkit)
 - [Connecting with the Business Model](https://github.com/VelezReyes/tech-fellows-col-2024/wiki/Fifth-Week-Toolkit)
 - [How to Ask Genuine Questions](https://github.com/VelezReyes/tech-fellows-col-2024/wiki/Sixth-Week-Toolkit)
+- [Taking your LinkedIn to the next level and preparing for interviews](https://github.com/VelezReyes/tech-fellows-col-2024/wiki/Eighth-Week-Toolkit)
+  - [Preparing for the Interview That Will Take You to the Next Level 🚀](https://github.com/VelezReyes/tech-fellows-col-2024/wiki/Eighth%E2%80%90two-Week-Toolkit)
 - [How to find your path and contribute to the development of society?](https://github.com/VelezReyes/tech-fellows-col-2024/wiki/Seventh-Week-Toolkit)
+- [Creating Meaning 🤗](https://github.com/VelezReyes/tech-fellows-col-2024/wiki/Nineth-Week-Toolkit)
+- [The End, What is the Next?](https://github.com/VelezReyes/tech-fellows-col-2024/wiki/Tenth-Week-Toolkit)
