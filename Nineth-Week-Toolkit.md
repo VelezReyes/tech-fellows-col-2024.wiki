@@ -2,7 +2,7 @@
 
 We have worked hard ⚒️ on finding meaning, giving it significance, and identifying what matters to us 🧑🏽‍🤝‍🧑🏽. This journey has taken us through different parts of ourselves, others, our environment, and the challenges we are going to face. We have surely noticed that there is more to do than just seeking meaning; we can create it in the things and projects that are important to us.
 
-For this reason, Mauricio 🧑‍ will assist us in this process with many ideas from the Tech Fellows 🧑‍💻 and you.
+For this reason, Marcelo 🧑‍ will assist us in this process with many ideas from the Tech Fellows 🧑‍💻 and you.
 
 [Introduction of Mars]
 
