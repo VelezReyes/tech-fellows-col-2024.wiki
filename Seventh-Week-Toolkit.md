@@ -22,7 +22,7 @@ But well, we are in the field of technology 🧑‍💻, and it might be initial
 
 However, technology is not only beneficial; it also has unexpected negative effects 😨. It creates new problems, not because those who developed the technology didn't consider them, but because it's impossible to solve a problem that doesn't exist or didn't exist at the time 😞. It's no secret that there are issues with social networks (please, watch the documentary "The Social Dilemma"), and now with the new and rapid developments in AI (watch [dilemma AI]). A developer has already expressed his [doubts and concerns about this], and due to the limited response from those leading technological development 😥, he decided to found an organization aimed at changing the way technology is developed 💪🏽. You can even take a course to learn more about this topic at the [Center for Humane Technology].
 
-## Reflexión acerca lo proposito de la tecnología
+## Reflection on the Purpose of Technology
 We believe there are ways to develop technology ethically, in a manner that respects users, while still enabling economic growth—but not at the expense of people's attention and harmony in democracies.
 
 Here, [Amartya Sen], a great thinker on welfare, shares with us the key points for achieving proper development and welfare.
