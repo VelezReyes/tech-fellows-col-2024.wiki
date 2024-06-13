@@ -2,9 +2,12 @@
 
 We have worked hard ⚒️ on finding meaning, giving it significance, and identifying what matters to us 🧑🏽‍🤝‍🧑🏽. This journey has taken us through different parts of ourselves, others, our environment, and the challenges we are going to face. We have surely noticed that there is more to do than just seeking meaning; we can create it in the things and projects that are important to us.
 
-For this reason, Marcelo 🧑‍ will assist us in this process with many ideas from the Tech Fellows 🧑‍💻 and you.
+For this reason, Marcelo 🧑‍ will assist us in this process with many ideas from the Tech Fellows 🧑‍💻 and you. Marcelo is a dedicated advocate for youth development and education, with a rich and diverse background. After earning a degree in Business Management in the United States, he articipated in the Leadership for Ethics and Peace Culture Youth Program at Palas Athena and studied at Schumacher College, which transformed his outlook on life.
+Marcelo has worked in the sports industry, non-profit sector, agribusiness, and e-commerce. He now focuses on empowering youth to achieve their full potential by engaging them in purpose-driven projects. Passionate about social innovation, sustainability, and human behavior, Marcelo believes in the power of community to transform society.
 
-[Introduction of Mars]
+![Marcelo_values](https://github.com/VelezReyes/tech-fellows-col-2024/assets/92340758/9904011d-179f-4a14-bee3-1d132187a3de)
+
+Since 2019, he has led weekly meditation sessions for youth across Latin America, incorporating social-emotional learning education. Marcelo aims to help young people connect with their calling and truth through contemplative practices, fostering inner and outer transformation and building beloved communities that evoke the best of humanity.
 
 ## How I Might Create Meaning Spaces in My Life?
 
